@@ -41,3 +41,9 @@ python scripts/build.py all --ndk <NDK路径> -j 4
 此前的 ARM64 Ubuntu / clang 18 / NDK sysroot 构建也已通过全部四个目标。macOS 构建尚未验证。
 
 本次重编译文件留在 `build/`，没有替换原成品，也未进行实机测试。原成品、生产代码和研究代码的内容保留；补充第三方许可、移除未使用的依赖头文件后，文件清单随发布版本更新。
+
+## 自动构建与公开文件
+
+[2026-12-04 的 GitHub Actions 检查](https://github.com/cos30lll/yh-phone-unlock/actions/runs/47311096679)已通过。Windows、Linux 均完成 125 个清单文件校验、Python 语法检查和四个 ARM64 目标的构建；构建后再次核对原文件，结果一致。
+
+公开仓库可匿名克隆，127 个发布文件与本地提交逐字节一致。[SOURCE_BASELINE.json](../SOURCE_BASELINE.json)记录生产源码、研究源码、构建脚本、运行脚本和原成品的输入摘要。原包未使用的 11 个 Keystone 头文件已移除；其余第三方代码未改，仅补齐许可材料。
