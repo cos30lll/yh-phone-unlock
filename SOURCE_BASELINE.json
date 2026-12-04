@@ -1,0 +1,107 @@
+{
+  "version": "v1.1",
+  "build_id": "dbe793ec2d7c0db49f33e6750664e1f5ef16edf2",
+  "files": [
+    {
+      "file": "bin/yh_dumpsdk",
+      "sha256": "d2f2526de4a244c9fdb10aad1fc5af7970b02ee0d5e705f644a8dc462866df13"
+    },
+    {
+      "file": "bin/yh_phone_all",
+      "sha256": "747d75dfb8405f3c580e17e6ea665be142df17a6c00ce012e3333445e529708c"
+    },
+    {
+      "file": "research/offline/packet_blocks.py",
+      "sha256": "6db162a8b5745036304e3f410755c88177c429a57f6d120274124d7cb277ddbc"
+    },
+    {
+      "file": "research/offline/packet_field_candidates.py",
+      "sha256": "630e81d0b8cb6d7f31771116c51c86c149d144d2b6b708e05fb6b009b87d083f"
+    },
+    {
+      "file": "research/offline/packet_live_export.py",
+      "sha256": "88fdd920113af5a1bb348f643f24e1eb823670ef84eb73db115b7dfdfc47f023"
+    },
+    {
+      "file": "research/offline/packet_movement.py",
+      "sha256": "f6aecacb7eb68768b2537a1cd7a33a2c48d88d613c2e6d032d4437c1f959b590"
+    },
+    {
+      "file": "research/offline/packet_parse_export.py",
+      "sha256": "4f29dc976b0bd64add9f34b6ed14896dcdcc90ec3c11a7c5511149a2163cfd5f"
+    },
+    {
+      "file": "research/offline/parse_ue_packets.py",
+      "sha256": "40bb4608607ac832bf02cfa5b690406599738d73a8ed5bed9d18f99792385763"
+    },
+    {
+      "file": "research/yh_live_snapshot.c",
+      "sha256": "89d60d56655a0b3acd63b9fb4695b7be7039f1e1445f272672ee43bb8c0b3bcf"
+    },
+    {
+      "file": "research/yh_packet_capture.c",
+      "sha256": "96ff82cc3f96e0957cab4c3f3106afded748335511138c7b35e1c763ded87fe6"
+    },
+    {
+      "file": "scripts/build.py",
+      "sha256": "e391f02f95762ae4b1d69d8e8936351879864f71c5b87ab0e5cfc82747cbfbc5"
+    },
+    {
+      "file": "scripts/make_manifest.py",
+      "sha256": "7f9ef0ec265755265cdf12a1774ab7e0e9386fc3166982b34117a108ca183d0c"
+    },
+    {
+      "file": "scripts/verify.py",
+      "sha256": "df493132f01c2cef8f0f43c0e2f57303f9d87522fc7c102646b5735d9313a948"
+    },
+    {
+      "file": "src/phone_all.h",
+      "sha256": "2b17ff71c7378eb19b1e5f82731a8de6f2510808925acec3af151e3af67f2c77"
+    },
+    {
+      "file": "src/phone_bits.c",
+      "sha256": "b4a69ea868340fd3a4ff4a9b3eb4d6620e77588c401e783236b3e7204e0e8905"
+    },
+    {
+      "file": "src/phone_bits.h",
+      "sha256": "7cefa66842707ae127bfae0ec8e9a980ef172731ed6b9a0c88a28173e770118b"
+    },
+    {
+      "file": "src/phone_main.c",
+      "sha256": "e3ea80a8fb39cb1f5d74e913c4eb6b83e69f19fb5233c99dc5cacc4b599bf4ad"
+    },
+    {
+      "file": "src/phone_session.c",
+      "sha256": "156a6e86023404776fcbeea6efce1e5e2b2d5a9666666b6d7b7873b818a74d8a"
+    },
+    {
+      "file": "src/phone_trace.c",
+      "sha256": "bab382f1a06acae35dc1e546d94d9d08c015c9ef30835092051b569b455293dc"
+    },
+    {
+      "file": "停止.sh",
+      "sha256": "7c3c67ca07dbe13ef73e412982b51d83e4905850e192702d807547825056cdc9"
+    },
+    {
+      "file": "执行.sh",
+      "sha256": "fc65f707a7bb9ffc3dc61f9aa2d93705fca5b094e5f93a59a9e7aa31adfd0f0c"
+    }
+  ],
+  "vendor_changes": [
+    "Added KittyMemoryEx MIT license",
+    "Updated nlohmann/json license to v3.12.0"
+  ],
+  "excluded_unused_keystone_headers": [
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/arm.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/arm64.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/evm.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/hexagon.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/keystone.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/mips.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/ppc.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/riscv.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/sparc.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/systemz.h",
+    "tools/dumpsdk/vendor/KittyMemoryEx/Deps/Keystone/includes/x86.h"
+  ]
+}

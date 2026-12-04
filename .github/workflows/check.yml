@@ -1,0 +1,48 @@
+name: Source and Android build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+
+jobs:
+  check:
+    name: Check and build (${{ matrix.os }})
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Verify files and Python syntax
+        run: python scripts/verify.py
+      - uses: android-actions/setup-android@v3
+      - name: Install NDK r26d
+        run: sdkmanager "ndk;26.3.11579264"
+      - name: Build four ARM64 tools
+        shell: python
+        run: |
+          import os
+          import subprocess
+          import sys
+          from pathlib import Path
+          sdk = Path(os.environ.get("ANDROID_HOME") or os.environ["ANDROID_SDK_ROOT"])
+          subprocess.run([sys.executable, "scripts/build.py", "all", "--ndk",
+                          str(sdk / "ndk" / "26.3.11579264")], check=True)
+      - name: Verify original files after building
+        run: python scripts/verify.py
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log-${{ matrix.os }}
+          path: build/android/build.log
