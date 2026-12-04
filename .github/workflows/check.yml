@@ -15,6 +15,7 @@ jobs:
   check:
     name: Check and build (${{ matrix.os }})
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
@@ -26,8 +27,9 @@ jobs:
       - name: Verify files and Python syntax
         run: python scripts/verify.py
       - uses: android-actions/setup-android@v3
-      - name: Install NDK r26d
-        run: sdkmanager "ndk;26.3.11579264"
+        with:
+          packages: "ndk;26.3.11579264"
+          log-accepted-android-sdk-licenses: false
       - name: Build four ARM64 tools
         shell: python
         run: |
